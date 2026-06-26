@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>鍾娸 | 個人簡介</title>
+    <meta name="description" content="鍾娸的個人簡介網站，包含中英文切換、深淺色主題與動畫效果。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Libre+Baskerville:wght@400;700&family=Cardo:wght@400;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  </head>
+  <body data-theme="light">
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <header class="topbar">
+      <div class="brand" id="brand">鍾娸</div>
+      <div class="controls">
+        <button class="icon-btn" id="langToggle" aria-label="Switch language">EN</button>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☀</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero card">
+        <div class="hero-copy">
+          <p class="eyebrow" id="eyebrow">學生 / 文字與日常的守望者</p>
+          <h1 id="heroName">在晨光與書頁之間，遇見一個名字</h1>
+          <p class="lead" id="heroLead">
+            我是鍾娸，也可以叫我97。若你喜歡，我也可以替你取一個更貼近心意的暱稱。
+          </p>
+          <div class="actions">
+            <a href="#contact" class="btn btn-primary" id="contactBtn">聯絡我</a>
+            <a href="#about" class="btn btn-secondary" id="aboutBtn">了解更多</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="avatar">ZQ</div>
+          <div>
+            <h2 id="profileTitle">一個安靜而溫柔的存在</h2>
+            <p id="profileText">喜歡留白，喜歡細節，也願意把生活裡的微光，慢慢寫成一句句話。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="grid">
+        <article class="card">
+          <h3 id="aboutTitle">關於我</h3>
+          <p id="aboutText">
+            我是鍾娸，也可以叫我97。你也可以替我取一個新的暱稱，像是把名字變成一段溫柔的故事。
+          </p>
+        </article>
+        <article class="card">
+          <h3 id="skillsTitle">技能專長</h3>
+          <ul class="chip-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>GSAP</li>
+            <li>Responsive Design</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card experience">
+        <h3 id="experienceTitle">經歷與亮點</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="dot"></span>
+            <div>
+              <h4 id="exp1Title">作品介紹</h4>
+              <p id="exp1Text">我是97，這是一段用來介紹我的小小作品與自我風格的文字。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="dot"></span>
+            <div>
+              <h4 id="exp2Title">優化跨裝置使用者體驗</h4>
+              <p id="exp2Text">專注於手機與桌面端的一致與流暢體驗。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="dot"></span>
+            <div>
+              <h4 id="exp3Title">持續探索設計與開發結合</h4>
+              <p id="exp3Text">將視覺美感與技術實作緊密結合，創造更有說服力的產品。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="card contact">
+        <h3 id="contactTitle">聯絡方式</h3>
+        <p id="contactText">歡迎透過以下方式與我交流。</p>
+        <div class="contact-links">
+          <p><strong>地址：</strong>宇宙中的一隅</p>
+          <p><strong>郵箱：</strong><a href="mailto:summy0908492438@163.com">summy0908492438@163.com</a></p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
